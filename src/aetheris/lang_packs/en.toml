@@ -1,0 +1,8 @@
+[metadata]
+code = "en"
+name = "English"
+
+[keywords]
+function = "function"
+return = "return"
+let = "let"

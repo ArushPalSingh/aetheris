@@ -1,0 +1,5 @@
+// Hello World in Aetheris
+
+function main():
+    print("Hello, World!")
+    print("Welcome to Aetheris!")

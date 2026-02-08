@@ -1,0 +1,11 @@
+// Automatic Parallelization
+
+function expensive_computation(x: Int32) -> Int32:
+    return x * x
+
+function main():
+    let numbers = Vector.from([1, 2, 3, 4, 5])
+    
+    // Automatically parallelized
+    for num in numbers:
+        print(expensive_computation(num))

@@ -1,0 +1,7 @@
+// Bounded Types Demo
+
+type Percentage = Bounded<0, 100>
+
+function main():
+    let score: Percentage = 95
+    print("Score: ", score)

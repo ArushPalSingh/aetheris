@@ -1,0 +1,8 @@
+[metadata]
+code = "es"
+name = "Español"
+
+[keywords]
+function = "función"
+return = "retornar"
+let = "sea"
