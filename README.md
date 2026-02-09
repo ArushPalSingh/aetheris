@@ -2,7 +2,7 @@
 
 > **A next-generation compiled language with intelligent memory management, innovative type system, and multilingual support**
 
-[![Build Status](https://github.com/yourusername/aetheris/workflows/CI/badge.svg)](https://github.com/yourusername/aetheris/actions)
+[![Build Status](https://github.com/ArushPalSingh/aetheris/workflows/CI/badge.svg)](https://github.com/ArushPalSingh/aetheris/actions)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
 ## 🌟 What is Aetheris?
