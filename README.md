@@ -2,6 +2,7 @@
 
 > **A next-generation compiled language with intelligent memory management, innovative type system, and multilingual support**
 
+[![Build Status](https://github.com/ArushPalSingh/aetheris/workflows/CI/badge.svg)](https://github.com/ArushPalSingh/aetheris/actions)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Python 3.8+](https://img.shields.io/badge/python-3.8+-blue.svg)](https://www.python.org/downloads/)
 [![Platform](https://img.shields.io/badge/platform-linux%20%7C%20macos%20%7C%20windows-lightgrey.svg)]()
